@@ -1,0 +1,98 @@
+cff-version: 1.2.0
+title: Noise and Risk
+message: >-
+  If you use or refer to this work, please cite the
+  monograph as given under preferred-citation, using its
+  DOI. Do not cite the deployment mirrors directly.
+type: software
+authors:
+  - given-names: Miguel
+    family-names: Moreno-Muñoz
+    email: utilizas@gmail.com
+    affiliation: University of Granada
+    orcid: 'https://orcid.org/0000-0002-0746-9587'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21836741
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.21836742
+    description: Version DOI (v1.0)
+repository-code: 'https://github.com/utilizas/noise'
+url: 'https://noise-and-risk.vercel.app/'
+abstract: >-
+  Environmental noise has moved, in the epidemiological
+  literature, from nuisance to a graded, no-threshold
+  cardiovascular, metabolic and cognitive risk factor. This
+  monograph sets out that shift and what follows from it:
+  the sources producing environmental noise, and the
+  instruments used to measure it, are both changing faster
+  than the governance meant to contain them.
+
+
+  Twelve chapters in three parts carry the argument. Part I
+  establishes noise as a measurable acoustic object and
+  examines the epistemology of its measurement — what a
+  decibel reading includes, and, more consequentially, what
+  it leaves out. Part II follows the sources reshaping the
+  soundscape as the energy and digital transitions unfold:
+  traffic, the electric vehicle and its mandated warning
+  sound, heat pumps, data centres, and the indoor
+  environments where noise degrades attention rather than
+  comfort. Part III turns to distribution, governance and
+  design — who bears the unequal burden of exposure, what
+  the standard metric renders visible or invisible to
+  regulators, and how soundscape design offers an
+  affirmative alternative to abatement alone.
+
+
+  A through-line beneath Chapters 2, 7 and 11, never
+  signposted in the prose itself, asks what instruments of
+  measurement render visible or invisible, and who benefits
+  from that invisibility — an argument in the philosophy of
+  science and agnotology applied to a material, measurable
+  object, not a metaphor.
+
+
+  Every empirical claim is anchored to a verified primary
+  source: international standards, WHO guidance, EU
+  directives and their national transpositions, and case
+  law. Fifteen self-contained interactive simulators
+  accompany the twelve chapters, each computing on the
+  parameter the reader sets rather than illustrating a fixed
+  result.
+keywords:
+  - environmental noise
+  - acoustics
+  - soundscape
+  - risk assessment
+  - noise mapping
+  - measurement politics
+  - instrumentation
+  - epistemology of measurement
+  - public health
+  - epidemiology
+  - measurement bias
+  - urban case studies
+  - Barcelona
+  - Granada
+  - environmental justice
+  - sonic injustice
+  - noise governance
+license:
+  - CC-BY-NC-SA-4.0
+  - PolyForm-Noncommercial-1.0.0
+version: '1.0'
+date-released: '2026-08-12'
+preferred-citation:
+  type: book
+  title: Noise and Risk
+  authors:
+    - given-names: Miguel
+      family-names: Moreno-Muñoz
+      affiliation: University of Granada
+      orcid: 'https://orcid.org/0000-0002-0746-9587'
+  doi: 10.5281/zenodo.21836741
+  url: 'https://noise-and-risk.vercel.app/'
+  year: 2026
+  month: 8
