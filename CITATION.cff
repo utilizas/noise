@@ -8,7 +8,7 @@ type: software
 authors:
   - given-names: Miguel
     family-names: Moreno-Muñoz
-    email: utilizas@gmail.com
+    email: mm3@ugr.es
     affiliation: University of Granada
     orcid: 'https://orcid.org/0000-0002-0746-9587'
 identifiers:
